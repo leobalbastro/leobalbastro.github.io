@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>mobile.dev · Portafolio de desarrollo mobile</title>
+<title>leobalbastro.dev · Portafolio de desarrollo mobile</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Inter:wght@400;600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
@@ -645,7 +645,7 @@ main{min-height:100vh;background:#0e1117;color:#f5f7fa}
 <body>
 <main id="app">
 <header class="site-header">
-  <a class="brand" href="#top" aria-label="mobile.dev, inicio"><span>&lt;/&gt;</span>mobile.dev</a>
+  <a class="brand" href="#top" aria-label="leobalbastro.dev, inicio"><span>&lt;/&gt;</span>leobalbastro.dev</a>
   <nav aria-label="Navegación principal">
     <a href="#proyectos">Proyectos</a>
     <a href="#sobre-mi">Sobre mí</a>
@@ -730,45 +730,20 @@ main{min-height:100vh;background:#0e1117;color:#f5f7fa}
 </section>
 
 <footer>
-  <strong>mobile.dev</strong>
-  <span>Portafolio de desarrollo móvil · Proyectos ficticios</span>
+  <strong>leobalbastro.dev</strong>
+  <span>Portafolio de desarrollo móvil</span>
   <a href="#top">Volver arriba ↑</a>
 </footer>
 </main>
 <script>
 const PROJECTS=[
-{id:'pulso',cat:'BIENESTAR',n:'P/02',title:'Pulso',desc:'Un registro de hábitos que hace visible el progreso de cada día.',tags:['Expo','Spring Boot'],accent:'#cbfa73',panel:'#1b2921',border:'#304538',icon:'2a412',cap:'Toca los hábitos para completar el día'},
-{id:'ruta',cat:'VIAJES',n:'P/03',title:'Ruta Local',desc:'Una guía de rutas urbanas para descubrir la ciudad a pie.',tags:['Expo','Spring Boot'],accent:'#a5c7ff',panel:'#1b2940',border:'#334968',icon:'d32a8',cap:'Elige un recorrido y empieza la ruta'},
-{id:'miga',cat:'FINANZAS',n:'P/04',title:'Miga',desc:'Un presupuesto de bolsillo para anotar gastos y saber cuánto queda.',tags:['Expo','Spring Boot'],accent:'#ffd398',panel:'#33271f',border:'#503b2a',icon:'3581d',cap:'Registra un gasto y actualiza el saldo'}];
+];
 const HABITS=['Tomar agua','Leer 10 min','Caminar'];
 const S={pulso:{done:['Tomar agua','Leer 10 min']},ruta:{route:'river',started:false},miga:{balance:248,adding:false,amount:'12.50',last:'Transporte'}};
 const TOP='<div class="phone-top" aria-hidden="true"><span>9:41</span><i></i></div>',HOME='<span class="home-indicator" aria-hidden="true"></span>';
 const bg=c=>`style="background:${c}"`;
 
-const screens={
-pulso(a){const s=S.pulso,n=s.done.length,all=n===HABITS.length;
-return `<div class="phone-screen" style="background:#111e19;color:#f2f8f3">${TOP}
-<p class="demo-eyebrow" style="color:${a}">MARTES 16</p><h4>${all?'¡Día completo!':'Mis hábitos'}</h4>
-<div class="demo-summary" ${bg('#213529')}><strong>${n} de ${HABITS.length} completados</strong><div class="progress" ${bg('#405745')}><span style="background:${a};width:${n/HABITS.length*100}%"></span></div></div>
-<div class="demo-list">${HABITS.map(h=>{const on=s.done.includes(h);return `<button class="demo-row" ${bg('#213529')} data-act="toggle" data-val="${h}" aria-pressed="${on}"><span>${h}</span><span style="color:${a}">${on?'✓':'+'}</span></button>`}).join('')}</div>
-<p class="demo-hint">${all?'Toca un hábito para desmarcarlo':'Toca para completar'}</p>${HOME}</div>`},
-ruta(a){const s=S.ruta,r=s.route==='river'?'Paseo del río':'Ruta del parque';
-return `<div class="phone-screen" style="background:#132135;color:#f0f6ff">${TOP}
-<p class="demo-eyebrow" style="color:${a}">${s.started?'EN CAMINO':'EN TU CIUDAD'}</p><h4>${s.started?r:'Explorar'}</h4>
-<div class="route-map" ${bg('#223654')}><img src="data:image/svg+xml;base64,PHN2ZyBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIiBvdmVyZmxvdz0idmlzaWJsZSIgc3R5bGU9ImRpc3BsYXk6IGJsb2NrOyIgd2lkdGg9IjEwOSIgaGVpZ2h0PSI4OCIgdmlld0JveD0iMCAwIDEwOSA4OCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgaWQ9IkNhbGxlcyB5IHRyYXphZG8iIGNsaXAtcGF0aD0idXJsKCNjbGlwMF8wXzEyKSI+CjxwYXRoIGlkPSJWZWN0b3IiIGQ9Ik0wIDE5SDEwOU0wIDM0SDEwOU0wIDU1SDEwOU0xMDkgNzBIMEwxMDggMk0xOCAwVjEwME00MiAwVjEwME02MSAwVjEwME04NiAwVjEwME05OCAwVjEwMCIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZT0iIzUwNjc4MiIvPgo8cGF0aCBpZD0iVmVjdG9yXzIiIGQ9Ik0wIDcyTDI3IDYzTDQzIDc2TDM3IDEwMEgwVjcyWiIgZmlsbD0iIzMwNEQ1NCIvPgo8cGF0aCBpZD0iVmVjdG9yXzMiIGQ9Ik0yMSA0NEwzOSAzNkw1MSAzOUw2MSAyMkw4MiAxNSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZT0iI0E1QzdGRiIvPgo8cGF0aCBpZD0iVmVjdG9yXzQiIGQ9Ik04MiAxOUM4NC4yMDkxIDE5IDg2IDE3LjIwOTEgODYgMTVDODYgMTIuNzkwOSA4NC4yMDkxIDExIDgyIDExQzc5Ljc5MDkgMTEgNzggMTIuNzkwOSA3OCAxNUM3OCAxNy4yMDkxIDc5Ljc5MDkgMTkgODIgMTlaIiBmaWxsPSIjQTVDN0ZGIi8+CjwvZz4KPGRlZnM+CjxjbGlwUGF0aCBpZD0iY2xpcDBfMF8xMiI+CjxyZWN0IHdpZHRoPSIxMDkiIGhlaWdodD0iODgiIGZpbGw9IndoaXRlIi8+CjwvY2xpcFBhdGg+CjwvZGVmcz4KPC9zdmc+Cg==" alt=""><span class="map-pin" ${bg(a)}></span>${s.started?`<span class="route-pulse" style="border-color:${a}"></span>`:''}</div>
-${s.started?`<div class="route-status" ${bg('#223654')}><span>35 min a pie</span><strong style="color:${a}">Próximo giro · 120 m</strong></div>`
-:`<div class="demo-list">${[['river','Paseo del río','2,4 km'],['park','Ruta del parque','1,8 km']].map(([k,t,d])=>`<button class="demo-row" ${bg('#223654')} data-act="route" data-val="${k}" aria-pressed="${s.route===k}"><span>${t}</span><span style="color:${a}">${d}</span></button>`).join('')}</div>`}
-<button class="demo-primary" style="background:${a};color:#12253e" data-act="start">${s.started?'Terminar ruta':'Empezar ruta'}</button>${HOME}</div>`},
-miga(a){const s=S.miga,row=(l,v)=>`<div class="demo-row" ${bg('#3c2c21')}><span>${l}</span><span style="color:${a}">${v}</span></div>`;
-return `<div class="phone-screen" style="background:#261d17;color:#fff7ec">${TOP}
-<p class="demo-eyebrow" style="color:${a}">${s.adding?'MOVIMIENTOS':'ESTE MES'}</p><h4>${s.adding?'Nuevo gasto':'Mi dinero'}</h4>
-${s.adding?`<label class="amount-field" ${bg('#3c2c21')}><span>IMPORTE</span><span class="amount-input"><input inputmode="decimal" value="${s.amount}" data-act="amount" aria-label="Importe del gasto"> €</span></label>
-<div class="demo-list">${row('Categoría','Comida')}${row('Fecha','Hoy')}</div>
-<button class="demo-primary" style="background:${a};color:#352416" data-act="save">Guardar gasto</button>`
-:`<div class="balance-card" ${bg('#3c2c21')}><span>DISPONIBLE</span><strong style="color:${a}">${s.balance.toLocaleString('es-ES',{minimumFractionDigits:2})} €</strong></div>
-<div class="demo-list">${row('Café','−3,50 €')}${row(s.last,'−8,00 €')}</div>
-<button class="demo-primary" style="background:${a};color:#352416" data-act="add">+ Agregar gasto</button>`}${HOME}</div>`}
-};
+
 
 function drawDemo(p){const el=document.querySelector(`[data-demo="${p.id}"]`);el.innerHTML=screens[p.id](p.accent)}
 document.getElementById('grid').innerHTML=PROJECTS.map(p=>`<article class="project-card">
@@ -779,14 +754,7 @@ document.getElementById('grid').innerHTML=PROJECTS.map(p=>`<article class="proje
 <div class="tag-list">${p.tags.map(t=>`<span>${t}</span>`).join('')}</div></article>`).join('');
 PROJECTS.forEach(drawDemo);
 
-const acts={
-toggle(v){const d=S.pulso.done;S.pulso.done=d.includes(v)?d.filter(x=>x!==v):[...d,v];return 'pulso'},
-route(v){S.ruta.route=v;return 'ruta'},
-start(){S.ruta.started=!S.ruta.started;return 'ruta'},
-add(){S.miga.adding=true;return 'miga'},
-save(){const n=parseFloat(String(S.miga.amount).replace(',','.'));if(!Number.isFinite(n)||n<=0)return null;
- S.miga.balance=Math.max(0,S.miga.balance-n);S.miga.last='Nuevo gasto';S.miga.adding=false;return 'miga'}
-};
+
 document.getElementById('grid').addEventListener('click',e=>{
  const b=e.target.closest('[data-act]');if(!b||b.dataset.act==='amount')return;
  const id=acts[b.dataset.act](b.dataset.val);
